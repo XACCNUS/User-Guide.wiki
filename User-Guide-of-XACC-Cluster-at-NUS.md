@@ -28,7 +28,7 @@ ssh username@xaccnodex.d2.comp.nus.edu.sg # Access the compute node through the 
 
 ### Setting the FPGA Environment
 
-Users should then use the following command to setup the environment:
+Users should then use the following command to set up the environment:
 ```shell
 # Set XRT Environment
 source /opt/xilinx/xrt/setup.sh
